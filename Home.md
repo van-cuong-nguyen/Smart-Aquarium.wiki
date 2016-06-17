@@ -1,8 +1,8 @@
 Based on Blynk system, our app design structure includes:
-* Display
+**Display**
 - Temperature display
 - Remaining food display
-* Control
+**Control**
 - Heater button
 - Air pump button
 - Lamp button
